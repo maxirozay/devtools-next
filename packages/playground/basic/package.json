@@ -20,7 +20,7 @@
     "serve": "^14.2.3",
     "typescript": "^5.4.5",
     "unocss": "^0.59.4",
-    "vite": "^5.2.11",
+    "vite": "^6.4.6",
     "vite-plugin-inspect": "^0.8.4",
     "vite-plugin-vue-devtools": "workspace:*"
   }
